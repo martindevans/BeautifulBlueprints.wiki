@@ -1,3 +1,4 @@
+```
 !Grid
 Name: Root
 Columns:
@@ -36,3 +37,4 @@ Children:
   - !Space
     MinWidth: 20
     Name: RightCol
+```
