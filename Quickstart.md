@@ -30,8 +30,8 @@ An element which maintains a specific aspect ratio as it is resized. Aspect rati
  - **Ratio** (number) is the target aspect ratio to maintain
  - **MinRatio** (number, optional) is the minimum ratio to allow
  - **MaxRatio** (number, optional) is the maximum ratio to allow
- - **HorizontalAlignment** (enum HorizontalAlignment, optional) is where the aspect ratio should position itself horizontally if there is slack space to the sides
- - **VerticalAlignment** (enum VerticalAlignment, optional) is where the aspect ratio should position itself vertical if there is slack space to the top or bottom
+ - **HorizontalAlignment** (string "Left"|"Right"|"Center", optional) is where the aspect ratio should position itself horizontally if there is slack space to the sides
+ - **VerticalAlignment** (string "Top"|"Bottom"|"Center", optional) is where the aspect ratio should position itself vertical if there is slack space to the top or bottom
  - **Children** (array, optional) is an array of child items. There may only be one child item in an AspectRatio element.
 
 ## !Fallback
@@ -47,7 +47,7 @@ Layouts can *fail* if they cannot satisfy all of their specified constraints. Th
 Fits multiple copies of a child element into itself. Fit element can be set to maximise or minimise the number of copies to fit, it will operate based on the Min/Max extents of the child.
 
  - **Children** (array, optional) is an array of (at most) a single child element to duplicate multiple times into the space.
- - **Orientation** (enum Orientation, optional) defines which direction the items are being fit into.
+ - **Orientation** (string Orientation, optional) defines which direction the items are being fit into.
  - **MinimizeRepeats** (bool, optional) defines if the fit should try to fit as *few* copies of the child as possible.
  - **AllowZeroRepeats** (bool, optional) defines if zero repeats are allowed. If set to false the fit element will *fail* if it cannot fit at least one child element.
 
